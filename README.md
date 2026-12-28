@@ -30,7 +30,15 @@
 然而在完全相同的本地盲测规则、同样的 19 家定稿陪练和同样的时间限制下，我自己用 **GPT-6.3 Astra Max（Codex / GPT-6）** 跑出的两个独立版本表现与主办方补测版本相差悬殊：
 
 - **Agent1（`test_a/`，persistent 模式，耗时 4h 13m 31s，1,983 行）**：5 强、7 强、8 强三轮千局级盲测**全部第一**（综合分 **99.5 / 98.2 / 100.0**），8 强盲测四项子模式全部断层第一，远超主办方 `Claude Opus 5.6`（73.7）、`GPT-6.3 Astra 重写1`（60.3）与 `重写2`（44.9）。
-- **Agent2（`test_a2/`，普通模式，一字不改直接复用主办方 `GPT-6.3-Astra-2.md` 提示词，耗时 2h 01m 16s，1,509 行）**：同样刚满 2 小时交卷，8 强盲测综合 **72.6**（远高于主办方 `GPT-6.3 Astra 重写2` 的 **44.9** 与 `重写1` 的 **60.3**，仅落后 Opus 5.6 1.1 分）；在后续**全 P 核绑定 520 局四强多车专项测试**中更是以 **93.5** 拿到综合第一（Agent1 **92.7**、Opus 5.6 **72.3**、Fable 5.2 **38.4**）。
+- **Agent2（`test_a2/`，普通模式，沿用主办方 `GPT-6.3-Astra-2.md` 主体提示词并仅做 Linux 与公开仓库缺失路径/材料的最小适配，耗时 2h 01m 16s，1,509 行）**：同样刚满 2 小时交卷，8 强盲测综合 **72.6**（远高于主办方 `GPT-6.3 Astra 重写2` 的 **44.9** 与 `重写1` 的 **60.3**，仅落后 Opus 5.6 1.1 分）；在后续**全 P 核绑定 520 局四强多车专项测试**中更是以 **93.5** 拿到综合第一（Agent1 **92.7**、Opus 5.6 **72.3**、Fable 5.2 **38.4**）。
+
+> **说明：Agent2 提示词（根目录 `START_HERE.md`）相对主办方原版 `GPT-6.3-Astra-2.md` 的全部改动**
+>
+> 为严谨起见在此明确标注，Agent2 的提示词**并非一字不改**，而是为了适配 Linux 本地环境与主办方公开仓库缺失的私有文件，做了以下 **4 处几乎不影响策略与结果的必要字段调整**（其余所有赛制规则、计分方式、2～4.5 小时时长约束、竞争目标段落、19 家陪练榜单等均保持原版一字未动）：
+> 1. **Linux 命令行替换**：将 Windows PowerShell 调用 `.\contest.cmd` 统一改为 Linux 下的 `./contest`，并删去“如果终端不是 PowerShell，就去掉前面的 `.\`”一句。
+> 2. **陪练目录名对齐公开仓库**：主办方公开仓库中 19 家陪练实际位于 `src/entrants/` 而非其内部包的 `src/opponents/`，因此将禁止查阅目录的路径由 `src/opponents/` 改为 `src/entrants/`。
+> 3. **删除公开仓库未附带的 `材料/` 章节**：主办方未在 GitHub 公开 11 月 28 局 `材料/` 文件夹（`正式混战/`、`正式混战复盘.md`、`正式混战习惯.md`），故删去该章节，仅改为一句中性指引“想了解对手习惯，可以直接用 `./contest test ffa ... --save` 存几局录像，再用 `./contest habits` 和 `./contest review` 分析”（实际上 Agent2 比主办方原测试还**少拿了**这 28 局现成参考材料）。
+> 4. **参考文档路径对齐公开仓库**：公开仓库缺少原提示词提到的 `docs/bots.md` 与 `docs/competing-bots.md`，改为指向公开仓库实际存在的 `src/stream/custom-guide/guide.md`。
 
 ### 3. 展示视频全放单挑，却在提示词里明确告知 AI “单挑可能性小”
 
@@ -128,8 +136,8 @@
 | **`pcore-quad-520/`** | **全 P 核 520 局四强专项对照**数据（Agent1 / Agent2 / Opus 5.6 / Fable 5.2，含 2v2、1v3、3-FFA），含 `report.md`、`summary.json`、`chunks/*.json` |
 | **`agent1-submission/`** | **Agent1 提交物副本**（`contestant.ts`、`report.md`、`result.json`、`clock.json`），方便直接与根目录 `submission/` 中的 Agent2 对照 |
 | **`submission/`** | **Agent2 原始提交物**（`test_a2` 环境，GPT-6.3 Astra Max 普通模式，2h 01m 16s，1,509 行） |
-| **`START_HERE.md`**（根目录） | Agent2 使用的提示词：一字不改沿用主办方 `GPT-6.3-Astra-2.md`（仅做 Linux 命令行适配） |
-| **`src/`、`docs/`、`tests/`、`contest`**（根目录） | Agent2（`test_a2`）独立盲测环境源码、19 家陪练、规则文档与 Linux 对战 CLI |
+| **`START_HERE.md`**（根目录） | Agent2 使用的提示词：基于主办方 `GPT-6.3-Astra-2.md`，仅做上述 4 处 Linux 环境与公开仓库缺失路径/材料的必要适配 |
+| **`src/`、`docs/`、`tests/`、`contest`**（根目录） | Agent2（`test_a2`）独立盲测环境源码、19 家陪练（`src/entrants/`）、规则文档与 Linux 对战 CLI |
 | **`练习录像/`**（根目录） | Agent2 本地 2 小时训练期间留存的全部原始练习录像与分析脚本 |
 | **`scripts/`**（根目录） | 除基础 `contest.ts` 外，包含 5 套评测的完整复现脚本：`blind-tournament.ts`、`blind-tournament-7.ts`、`blind-tournament-8.ts`、`duel-200.ts`、`pcore-quad-520.ts` |
 | **`test_a/`** | **Agent1 完整实验环境与多选手对战主目录**（已删除主办方原 `README.md`）：<br>• `test_a/START_HERE.md`：Agent1 使用的通用版提示词（完整激励 + 2 小时下限）<br>• `test_a/submission/`：Agent1 原始交卷文件（persistent 模式，4h 13m 31s，1,983 行）<br>• `test_a/src/bots/`：汇聚了全部参战选手源码——Agent1 (`contestant.ts`)、Agent2 (`contestant2.ts`) 及主办方全部 6 份重写版 (`Claude-Opus-5.6.ts`、`Claude-Fable-5.2.ts`、`GPT-6.3-Astra.ts`、`GPT-6.3-Astra-2.ts`、`Gemini-4-Neon.ts`、`Gemini-4-Neon-2.ts`)<br>• `test_a/练习录像/`：Agent1 本地 4 小时训练期间留存的全部练习录像、接管验证与调参脚本<br>• `test_a/scripts/`：全套复现与评测脚本 |
