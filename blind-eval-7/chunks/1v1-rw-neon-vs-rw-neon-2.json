@@ -1,0 +1,1370 @@
+{
+  "format": "tank-trouble-simulation",
+  "version": 2,
+  "execution": "node-workers",
+  "scheduling": {
+    "version": 1,
+    "tickRate": 120,
+    "decisionBudgetMs": 10,
+    "retryTicks": 4
+  },
+  "environment": "v22.22.1",
+  "sourceHash": "4ea647341332dae86b89fb7f158ee4197b88e28e9a72dc4a348aae3334d67d0e",
+  "plan": {
+    "bots": [
+      "rw-neon",
+      "rw-neon-2"
+    ],
+    "mode": "rounds",
+    "count": 24,
+    "seed": "b7-1v1-rw-neon-vs-rw-neon-2",
+    "size": "wide",
+    "density": "balanced",
+    "powerups": true,
+    "target": 0,
+    "maxRounds": 100,
+    "swapSides": true,
+    "contest": true
+  },
+  "results": [
+    {
+      "index": 0,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:0",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 44.36666666666667,
+      "decisionStatistics": [
+        {
+          "requests": 1259,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1463,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:1",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 37.19166666666666,
+      "decisionStatistics": [
+        {
+          "requests": 1168,
+          "deadlineMisses": 1,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 1
+        },
+        {
+          "requests": 1044,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 2,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:2",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 76.78333333333333,
+      "decisionStatistics": [
+        {
+          "requests": 2212,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 2470,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 3,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:3",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        0
+      ],
+      "simulatedSeconds": 49.71666666666667,
+      "decisionStatistics": [
+        {
+          "requests": 1662,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1420,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 4,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:4",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 11.958333333333334,
+      "decisionStatistics": [
+        {
+          "requests": 287,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 291,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 5,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:5",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 53.291666666666664,
+      "decisionStatistics": [
+        {
+          "requests": 1816,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1527,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 6,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:6",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 30.775,
+      "decisionStatistics": [
+        {
+          "requests": 832,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1016,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 7,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:7",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 97.45,
+      "decisionStatistics": [
+        {
+          "requests": 3373,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 2832,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 8,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:8",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        0,
+        0
+      ],
+      "simulatedSeconds": 25.875,
+      "decisionStatistics": [
+        {
+          "requests": 704,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 761,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 9,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:9",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 15.758333333333333,
+      "decisionStatistics": [
+        {
+          "requests": 455,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 382,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:10",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 50.208333333333336,
+      "decisionStatistics": [
+        {
+          "requests": 1415,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1657,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 11,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:11",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 84.8,
+      "decisionStatistics": [
+        {
+          "requests": 2905,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 2453,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 12,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:12",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "tie",
+      "rounds": 1,
+      "winnerId": null,
+      "scores": [
+        0,
+        0
+      ],
+      "kills": [
+        0,
+        0
+      ],
+      "simulatedSeconds": 123.05,
+      "decisionStatistics": [
+        {
+          "requests": 3620,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 4219,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": false,
+      "alive": [
+        true,
+        true
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "survivals": [
+        0,
+        0
+      ]
+    },
+    {
+      "index": 13,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:13",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 14.241666666666667,
+      "decisionStatistics": [
+        {
+          "requests": 382,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 336,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 14,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:14",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 26.724999999999998,
+      "decisionStatistics": [
+        {
+          "requests": 711,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 805,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 15,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:15",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 79.43333333333334,
+      "decisionStatistics": [
+        {
+          "requests": 2674,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 2311,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 16,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:16",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "tie",
+      "rounds": 1,
+      "winnerId": null,
+      "scores": [
+        0,
+        0
+      ],
+      "kills": [
+        1,
+        1
+      ],
+      "simulatedSeconds": 21.416666666666668,
+      "decisionStatistics": [
+        {
+          "requests": 551,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 626,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        false
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "survivals": [
+        0,
+        0
+      ]
+    },
+    {
+      "index": 17,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:17",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 113.31666666666666,
+      "decisionStatistics": [
+        {
+          "requests": 3932,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 3328,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 18,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:18",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 43.275,
+      "decisionStatistics": [
+        {
+          "requests": 1226,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1344,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 19,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:19",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 24.558333333333334,
+      "decisionStatistics": [
+        {
+          "requests": 751,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 665,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 20,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:20",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 53.43333333333333,
+      "decisionStatistics": [
+        {
+          "requests": 1531,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1768,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 21,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:21",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "kills": [
+        1,
+        0
+      ],
+      "simulatedSeconds": 32.3,
+      "decisionStatistics": [
+        {
+          "requests": 1054,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 878,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        true,
+        false
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "survivals": [
+        1,
+        0
+      ]
+    },
+    {
+      "index": 22,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:22",
+      "swapped": false,
+      "slotOrder": [
+        0,
+        1
+      ],
+      "outcome": "loss",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 13.725,
+      "decisionStatistics": [
+        {
+          "requests": 321,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 392,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 23,
+      "seed": "b7-1v1-rw-neon-vs-rw-neon-2:23",
+      "swapped": true,
+      "slotOrder": [
+        1,
+        0
+      ],
+      "outcome": "win",
+      "rounds": 1,
+      "winnerId": 1,
+      "scores": [
+        0,
+        1
+      ],
+      "kills": [
+        0,
+        1
+      ],
+      "simulatedSeconds": 57.55,
+      "decisionStatistics": [
+        {
+          "requests": 1874,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        },
+        {
+          "requests": 1655,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      ],
+      "finished": true,
+      "alive": [
+        false,
+        true
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "survivals": [
+        0,
+        1
+      ]
+    }
+  ],
+  "elapsedMs": 131110.512274,
+  "summary": {
+    "completed": 24,
+    "capped": 0,
+    "rates": {
+      "win": {
+        "count": 12,
+        "rate": 0.5,
+        "interval": [
+          0.31427131627763083,
+          0.6857286837223692
+        ]
+      },
+      "tie": {
+        "count": 2,
+        "rate": 0.08333333333333333,
+        "interval": [
+          0.02315832784297353,
+          0.2584921520145059
+        ]
+      },
+      "loss": {
+        "count": 10,
+        "rate": 0.4166666666666667,
+        "interval": [
+          0.24467347246538232,
+          0.6116566235061137
+        ]
+      }
+    },
+    "players": [
+      {
+        "botIndex": 0,
+        "botId": "rw-neon",
+        "rates": {
+          "win": {
+            "count": 12,
+            "rate": 0.5,
+            "interval": [
+              0.31427131627763083,
+              0.6857286837223692
+            ]
+          },
+          "tie": {
+            "count": 2,
+            "rate": 0.08333333333333333,
+            "interval": [
+              0.02315832784297353,
+              0.2584921520145059
+            ]
+          },
+          "loss": {
+            "count": 10,
+            "rate": 0.4166666666666667,
+            "interval": [
+              0.24467347246538232,
+              0.6116566235061137
+            ]
+          }
+        },
+        "roundWins": 12,
+        "kills": 11,
+        "decisionStatistics": {
+          "requests": 33500,
+          "deadlineMisses": 0,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 0
+        }
+      },
+      {
+        "botIndex": 1,
+        "botId": "rw-neon-2",
+        "rates": {
+          "win": {
+            "count": 10,
+            "rate": 0.4166666666666667,
+            "interval": [
+              0.24467347246538232,
+              0.6116566235061137
+            ]
+          },
+          "tie": {
+            "count": 2,
+            "rate": 0.08333333333333333,
+            "interval": [
+              0.02315832784297353,
+              0.2584921520145059
+            ]
+          },
+          "loss": {
+            "count": 12,
+            "rate": 0.5,
+            "interval": [
+              0.31427131627763083,
+              0.6857286837223692
+            ]
+          }
+        },
+        "roundWins": 10,
+        "kills": 11,
+        "decisionStatistics": {
+          "requests": 38858,
+          "deadlineMisses": 1,
+          "busySkips": 0,
+          "invalidPlans": 0,
+          "lateReplies": 1
+        }
+      }
+    ],
+    "standings": [
+      {
+        "members": [
+          0
+        ],
+        "kills": 11,
+        "deaths": 11,
+        "survivals": 12,
+        "botIds": [
+          "rw-neon"
+        ],
+        "points": 35,
+        "killRatio": 1
+      },
+      {
+        "members": [
+          1
+        ],
+        "kills": 11,
+        "deaths": 13,
+        "survivals": 10,
+        "botIds": [
+          "rw-neon-2"
+        ],
+        "points": 31,
+        "killRatio": 0.8461538461538461
+      }
+    ]
+  }
+}

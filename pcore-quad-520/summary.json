@@ -1,0 +1,307 @@
+{
+  "totalRounds": 520,
+  "overall": [
+    {
+      "bot": "contestant2",
+      "label": "Agent2 (test_a2 / 2h01m)",
+      "avgRating": 93.46804511278197,
+      "two": {
+        "mean": 2.2598039215686274,
+        "rating": 86.65413533834587
+      },
+      "solo": {
+        "mean": 1.2307692307692308,
+        "rating": 100
+      },
+      "ffa3": {
+        "mean": 1.4814814814814814,
+        "rating": 93.75
+      },
+      "requests": 594084,
+      "misses": 17,
+      "missPct": 0.0028615481985712456
+    },
+    {
+      "bot": "contestant",
+      "label": "Agent1 (test_a / 4h13m)",
+      "avgRating": 92.70833333333333,
+      "two": {
+        "mean": 2.607843137254902,
+        "rating": 100
+      },
+      "solo": {
+        "mean": 0.9615384615384616,
+        "rating": 78.125
+      },
+      "ffa3": {
+        "mean": 1.5802469135802468,
+        "rating": 100
+      },
+      "requests": 421789,
+      "misses": 59,
+      "missPct": 0.013988036672364618
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "avgRating": 72.3312186716792,
+      "two": {
+        "mean": 2.215686274509804,
+        "rating": 84.9624060150376
+      },
+      "solo": {
+        "mean": 0.5,
+        "rating": 40.625
+      },
+      "ffa3": {
+        "mean": 1.4444444444444444,
+        "rating": 91.40625
+      },
+      "requests": 445354,
+      "misses": 319,
+      "missPct": 0.07162841245391306
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "avgRating": 38.36152882205514,
+      "two": {
+        "mean": 1.5343137254901962,
+        "rating": 58.83458646616542
+      },
+      "solo": {
+        "mean": 0.25,
+        "rating": 20.3125
+      },
+      "ffa3": {
+        "mean": 0.5679012345679012,
+        "rating": 35.9375
+      },
+      "requests": 598945,
+      "misses": 70,
+      "missPct": 0.011687216689345432
+    }
+  ],
+  "twoRows": [
+    {
+      "bot": "contestant",
+      "label": "Agent1 (test_a / 4h13m)",
+      "rounds": 204,
+      "totalPoints": 532,
+      "mean": 2.607843137254902,
+      "low": 2.3847278072350564,
+      "high": 2.8309584672747476,
+      "kills": 280,
+      "deaths": 216,
+      "kd": 1.2962962962962963,
+      "survivals": 126,
+      "survRate": 61.76470588235294,
+      "requests": 207966,
+      "misses": 26,
+      "missPct": 0.012502043603281306,
+      "rating": 100
+    },
+    {
+      "bot": "contestant2",
+      "label": "Agent2 (test_a2 / 2h01m)",
+      "rounds": 204,
+      "totalPoints": 461,
+      "mean": 2.2598039215686274,
+      "low": 2.0224645879143135,
+      "high": 2.4971432552229413,
+      "kills": 249,
+      "deaths": 251,
+      "kd": 0.9920318725099602,
+      "survivals": 106,
+      "survRate": 51.96078431372549,
+      "requests": 289665,
+      "misses": 7,
+      "missPct": 0.0024165846754008943,
+      "rating": 86.65413533834587
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 204,
+      "totalPoints": 452,
+      "mean": 2.215686274509804,
+      "low": 1.9719299686527925,
+      "high": 2.4594425803668156,
+      "kills": 240,
+      "deaths": 258,
+      "kd": 0.9302325581395349,
+      "survivals": 106,
+      "survRate": 51.96078431372549,
+      "requests": 213317,
+      "misses": 112,
+      "missPct": 0.05250401983901892,
+      "rating": 84.9624060150376
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 204,
+      "totalPoints": 313,
+      "mean": 1.5343137254901962,
+      "low": 1.3107555473238777,
+      "high": 1.7578719036565147,
+      "kills": 185,
+      "deaths": 313,
+      "kd": 0.5910543130990416,
+      "survivals": 64,
+      "survRate": 31.372549019607842,
+      "requests": 268633,
+      "misses": 32,
+      "missPct": 0.011912162690361943,
+      "rating": 58.83458646616542
+    }
+  ],
+  "soloRows": [
+    {
+      "bot": "contestant2",
+      "label": "Agent2 (test_a2 / 2h01m)",
+      "rounds": 52,
+      "totalPoints": 64,
+      "mean": 1.2307692307692308,
+      "low": 0.7327338283173864,
+      "high": 1.7288046332210754,
+      "kills": 44,
+      "deaths": 41,
+      "kd": 1.0731707317073171,
+      "survivals": 10,
+      "survRate": 19.23076923076923,
+      "requests": 62505,
+      "misses": 1,
+      "missPct": 0.0015998720102391808,
+      "rating": 100
+    },
+    {
+      "bot": "contestant",
+      "label": "Agent1 (test_a / 4h13m)",
+      "rounds": 52,
+      "totalPoints": 50,
+      "mean": 0.9615384615384616,
+      "low": 0.5277155745785167,
+      "high": 1.3953613484984064,
+      "kills": 36,
+      "deaths": 44,
+      "kd": 0.8181818181818182,
+      "survivals": 7,
+      "survRate": 13.461538461538462,
+      "requests": 39651,
+      "misses": 18,
+      "missPct": 0.04539608080502383,
+      "rating": 78.125
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 52,
+      "totalPoints": 26,
+      "mean": 0.5,
+      "low": 0.2229186810424893,
+      "high": 0.7770813189575108,
+      "kills": 22,
+      "deaths": 50,
+      "kd": 0.44,
+      "survivals": 2,
+      "survRate": 3.8461538461538463,
+      "requests": 34030,
+      "misses": 66,
+      "missPct": 0.1939465177784308,
+      "rating": 40.625
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 52,
+      "totalPoints": 13,
+      "mean": 0.25,
+      "low": 0.08965017503904926,
+      "high": 0.41034982496095074,
+      "kills": 13,
+      "deaths": 52,
+      "kd": 0.25,
+      "survivals": 0,
+      "survRate": 0,
+      "requests": 51496,
+      "misses": 11,
+      "missPct": 0.021360882398632902,
+      "rating": 20.3125
+    }
+  ],
+  "ffa3Rows": [
+    {
+      "bot": "contestant",
+      "label": "Agent1 (test_a / 4h13m)",
+      "rounds": 81,
+      "totalPoints": 128,
+      "mean": 1.5802469135802468,
+      "low": 1.2310135816456707,
+      "high": 1.929480245514823,
+      "kills": 64,
+      "deaths": 48,
+      "kd": 1.3333333333333333,
+      "survivals": 32,
+      "survRate": 39.50617283950617,
+      "requests": 90005,
+      "misses": 4,
+      "missPct": 0.0044441975445808565,
+      "rating": 100
+    },
+    {
+      "bot": "contestant2",
+      "label": "Agent2 (test_a2 / 2h01m)",
+      "rounds": 81,
+      "totalPoints": 120,
+      "mean": 1.4814814814814814,
+      "low": 1.1136511544013314,
+      "high": 1.8493118085616314,
+      "kills": 56,
+      "deaths": 48,
+      "kd": 1.1666666666666667,
+      "survivals": 32,
+      "survRate": 39.50617283950617,
+      "requests": 132305,
+      "misses": 1,
+      "missPct": 0.0007558293337364423,
+      "rating": 93.75
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 81,
+      "totalPoints": 117,
+      "mean": 1.4444444444444444,
+      "low": 1.0916041175311277,
+      "high": 1.797284771357761,
+      "kills": 59,
+      "deaths": 52,
+      "kd": 1.1346153846153846,
+      "survivals": 29,
+      "survRate": 35.80246913580247,
+      "requests": 105198,
+      "misses": 30,
+      "missPct": 0.02851765242685222,
+      "rating": 91.40625
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 81,
+      "totalPoints": 46,
+      "mean": 0.5679012345679012,
+      "low": 0.3150109884053095,
+      "high": 0.8207914807304929,
+      "kills": 22,
+      "deaths": 69,
+      "kd": 0.3188405797101449,
+      "survivals": 12,
+      "survRate": 14.814814814814815,
+      "requests": 130523,
+      "misses": 17,
+      "missPct": 0.01302452441332179,
+      "rating": 35.9375
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "totalRounds": 1020,
+  "overall": [
+    {
+      "bot": "contestant",
+      "label": "你的Agent (Codex/GPT-6)",
+      "avgRating": 99.52830188679245,
+      "ffa": {
+        "mean": 2.03,
+        "rating": 100
+      },
+      "duel": {
+        "mean": 2.08,
+        "rating": 98.11320754716981
+      },
+      "two": {
+        "mean": 2.8819444444444446,
+        "rating": 100
+      },
+      "solo": {
+        "mean": 1.8125,
+        "rating": 100
+      },
+      "requests": 511098,
+      "misses": 1
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "avgRating": 76.7765643856213,
+      "ffa": {
+        "mean": 1.56,
+        "rating": 76.84729064039409
+      },
+      "duel": {
+        "mean": 2.12,
+        "rating": 100
+      },
+      "two": {
+        "mean": 2.3958333333333335,
+        "rating": 83.13253012048193
+      },
+      "solo": {
+        "mean": 0.8541666666666666,
+        "rating": 47.12643678160919
+      },
+      "requests": 666629,
+      "misses": 79
+    },
+    {
+      "bot": "rw-astra63",
+      "label": "GPT-6.3 Astra (重写)",
+      "avgRating": 63.30836077836768,
+      "ffa": {
+        "mean": 1.22,
+        "rating": 60.09852216748769
+      },
+      "duel": {
+        "mean": 1.61,
+        "rating": 75.94339622641509
+      },
+      "two": {
+        "mean": 1.9861111111111112,
+        "rating": 68.9156626506024
+      },
+      "solo": {
+        "mean": 0.875,
+        "rating": 48.275862068965516
+      },
+      "requests": 884062,
+      "misses": 1
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "avgRating": 36.02310394099868,
+      "ffa": {
+        "mean": 0.52,
+        "rating": 25.615763546798032
+      },
+      "duel": {
+        "mean": 0.75,
+        "rating": 35.37735849056604
+      },
+      "two": {
+        "mean": 1.7986111111111112,
+        "rating": 62.40963855421686
+      },
+      "solo": {
+        "mean": 0.375,
+        "rating": 20.689655172413794
+      },
+      "requests": 878441,
+      "misses": 11
+    },
+    {
+      "bot": "rw-neon",
+      "label": "Gemini 4 Neon (重写)",
+      "avgRating": 30.013990108589386,
+      "ffa": {
+        "mean": 0.39,
+        "rating": 19.211822660098523
+      },
+      "duel": {
+        "mean": 0.645,
+        "rating": 30.424528301886795
+      },
+      "two": {
+        "mean": 1.6319444444444444,
+        "rating": 56.62650602409638
+      },
+      "solo": {
+        "mean": 0.25,
+        "rating": 13.793103448275861
+      },
+      "requests": 638223,
+      "misses": 38
+    }
+  ],
+  "ffaRows": [
+    {
+      "bot": "contestant",
+      "label": "你的Agent (Codex/GPT-6)",
+      "rounds": 100,
+      "totalPoints": 203,
+      "mean": 2.03,
+      "low": 1.6496000169943388,
+      "high": 2.410399983005661,
+      "kills": 135,
+      "deaths": 66,
+      "kd": 2.0454545454545454,
+      "survivals": 34,
+      "survRate": 34,
+      "requests": 115588,
+      "misses": 0,
+      "rating": 100
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 100,
+      "totalPoints": 156,
+      "mean": 1.56,
+      "low": 1.2264915272228583,
+      "high": 1.8935084727771418,
+      "kills": 100,
+      "deaths": 72,
+      "kd": 1.3888888888888888,
+      "survivals": 28,
+      "survRate": 28,
+      "requests": 129490,
+      "misses": 13,
+      "rating": 76.84729064039409
+    },
+    {
+      "bot": "rw-astra63",
+      "label": "GPT-6.3 Astra (重写)",
+      "rounds": 100,
+      "totalPoints": 122,
+      "mean": 1.22,
+      "low": 0.9283787817227716,
+      "high": 1.5116212182772284,
+      "kills": 88,
+      "deaths": 83,
+      "kd": 1.0602409638554218,
+      "survivals": 17,
+      "survRate": 17,
+      "requests": 176553,
+      "misses": 0,
+      "rating": 60.09852216748769
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 100,
+      "totalPoints": 52,
+      "mean": 0.52,
+      "low": 0.32804084609564266,
+      "high": 0.7119591539043574,
+      "kills": 38,
+      "deaths": 92,
+      "kd": 0.41304347826086957,
+      "survivals": 7,
+      "survRate": 7,
+      "requests": 151377,
+      "misses": 1,
+      "rating": 25.615763546798032
+    },
+    {
+      "bot": "rw-neon",
+      "label": "Gemini 4 Neon (重写)",
+      "rounds": 100,
+      "totalPoints": 39,
+      "mean": 0.39,
+      "low": 0.20333948494984846,
+      "high": 0.5766605150501516,
+      "kills": 23,
+      "deaths": 91,
+      "kd": 0.25274725274725274,
+      "survivals": 8,
+      "survRate": 8,
+      "requests": 98466,
+      "misses": 3,
+      "rating": 19.211822660098523
+    }
+  ],
+  "duelRows": [
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 200,
+      "totalPoints": 424,
+      "mean": 2.12,
+      "low": 1.9374845644305516,
+      "high": 2.3025154355694486,
+      "kills": 140,
+      "deaths": 57,
+      "kd": 2.456140350877193,
+      "survivals": 142,
+      "survRate": 71,
+      "requests": 260113,
+      "misses": 26,
+      "rating": 100
+    },
+    {
+      "bot": "contestant",
+      "label": "你的Agent (Codex/GPT-6)",
+      "rounds": 200,
+      "totalPoints": 416,
+      "mean": 2.08,
+      "low": 1.890326838109055,
+      "high": 2.269673161890945,
+      "kills": 138,
+      "deaths": 61,
+      "kd": 2.262295081967213,
+      "survivals": 139,
+      "survRate": 69.5,
+      "requests": 151285,
+      "misses": 0,
+      "rating": 98.11320754716981
+    },
+    {
+      "bot": "rw-astra63",
+      "label": "GPT-6.3 Astra (重写)",
+      "rounds": 200,
+      "totalPoints": 322,
+      "mean": 1.61,
+      "low": 1.4063724377187534,
+      "high": 1.8136275622812468,
+      "kills": 108,
+      "deaths": 89,
+      "kd": 1.2134831460674158,
+      "survivals": 107,
+      "survRate": 53.5,
+      "requests": 347786,
+      "misses": 0,
+      "rating": 75.94339622641509
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 200,
+      "totalPoints": 150,
+      "mean": 0.75,
+      "low": 0.5738409238770181,
+      "high": 0.9261590761229819,
+      "kills": 50,
+      "deaths": 143,
+      "kd": 0.34965034965034963,
+      "survivals": 50,
+      "survRate": 25,
+      "requests": 363023,
+      "misses": 4,
+      "rating": 35.37735849056604
+    },
+    {
+      "bot": "rw-neon",
+      "label": "Gemini 4 Neon (重写)",
+      "rounds": 200,
+      "totalPoints": 129,
+      "mean": 0.645,
+      "low": 0.4777523672715628,
+      "high": 0.8122476327284373,
+      "kills": 41,
+      "deaths": 152,
+      "kd": 0.26973684210526316,
+      "survivals": 44,
+      "survRate": 22,
+      "requests": 268429,
+      "misses": 5,
+      "rating": 30.424528301886795
+    }
+  ],
+  "twoRows": [
+    {
+      "bot": "contestant",
+      "label": "你的Agent (Codex/GPT-6)",
+      "rounds": 144,
+      "totalPoints": 415,
+      "mean": 2.8819444444444446,
+      "low": 2.623153050203055,
+      "high": 3.1407358386858344,
+      "kills": 215,
+      "deaths": 124,
+      "kd": 1.7338709677419355,
+      "survivals": 100,
+      "survRate": 69.44444444444444,
+      "requests": 129227,
+      "misses": 0,
+      "rating": 100
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 144,
+      "totalPoints": 345,
+      "mean": 2.3958333333333335,
+      "low": 2.108535221724581,
+      "high": 2.6831314449420858,
+      "kills": 181,
+      "deaths": 163,
+      "kd": 1.1104294478527608,
+      "survivals": 82,
+      "survRate": 56.94444444444444,
+      "requests": 147571,
+      "misses": 12,
+      "rating": 83.13253012048193
+    },
+    {
+      "bot": "rw-astra63",
+      "label": "GPT-6.3 Astra (重写)",
+      "rounds": 144,
+      "totalPoints": 286,
+      "mean": 1.9861111111111112,
+      "low": 1.6944516965418557,
+      "high": 2.2777705256803666,
+      "kills": 158,
+      "deaths": 196,
+      "kd": 0.8061224489795918,
+      "survivals": 64,
+      "survRate": 44.44444444444444,
+      "requests": 207472,
+      "misses": 0,
+      "rating": 68.9156626506024
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 144,
+      "totalPoints": 259,
+      "mean": 1.7986111111111112,
+      "low": 1.5136857207140901,
+      "high": 2.083536501508132,
+      "kills": 143,
+      "deaths": 201,
+      "kd": 0.7114427860696517,
+      "survivals": 58,
+      "survRate": 40.27777777777778,
+      "requests": 192773,
+      "misses": 4,
+      "rating": 62.40963855421686
+    },
+    {
+      "bot": "rw-neon",
+      "label": "Gemini 4 Neon (重写)",
+      "rounds": 144,
+      "totalPoints": 235,
+      "mean": 1.6319444444444444,
+      "low": 1.3535319692858718,
+      "high": 1.910356919603017,
+      "kills": 139,
+      "deaths": 210,
+      "kd": 0.6619047619047619,
+      "survivals": 48,
+      "survRate": 33.333333333333336,
+      "requests": 140042,
+      "misses": 6,
+      "rating": 56.62650602409638
+    }
+  ],
+  "soloRows": [
+    {
+      "bot": "contestant",
+      "label": "你的Agent (Codex/GPT-6)",
+      "rounds": 48,
+      "totalPoints": 87,
+      "mean": 1.8125,
+      "low": 1.2692478332609554,
+      "high": 2.3557521667390446,
+      "kills": 57,
+      "deaths": 32,
+      "kd": 1.78125,
+      "survivals": 15,
+      "survRate": 31.25,
+      "requests": 43852,
+      "misses": 0,
+      "rating": 100
+    },
+    {
+      "bot": "rw-astra63",
+      "label": "GPT-6.3 Astra (重写)",
+      "rounds": 48,
+      "totalPoints": 42,
+      "mean": 0.875,
+      "low": 0.4680591117559914,
+      "high": 1.2819408882440086,
+      "kills": 32,
+      "deaths": 43,
+      "kd": 0.7441860465116279,
+      "survivals": 5,
+      "survRate": 10.416666666666666,
+      "requests": 54114,
+      "misses": 1,
+      "rating": 48.275862068965516
+    },
+    {
+      "bot": "rw-opus56",
+      "label": "Claude Opus 5.6 (重写)",
+      "rounds": 48,
+      "totalPoints": 41,
+      "mean": 0.8541666666666666,
+      "low": 0.41749487375105787,
+      "high": 1.2908384595822753,
+      "kills": 31,
+      "deaths": 42,
+      "kd": 0.7380952380952381,
+      "survivals": 5,
+      "survRate": 10.416666666666666,
+      "requests": 42706,
+      "misses": 11,
+      "rating": 47.12643678160919
+    },
+    {
+      "bot": "rw-fable52",
+      "label": "Claude Fable 5.2 (重写)",
+      "rounds": 48,
+      "totalPoints": 18,
+      "mean": 0.375,
+      "low": 0.10996788632960769,
+      "high": 0.6400321136703924,
+      "kills": 14,
+      "deaths": 46,
+      "kd": 0.30434782608695654,
+      "survivals": 2,
+      "survRate": 4.166666666666667,
+      "requests": 38814,
+      "misses": 1,
+      "rating": 20.689655172413794
+    },
+    {
+      "bot": "rw-neon",
+      "label": "Gemini 4 Neon (重写)",
+      "rounds": 48,
+      "totalPoints": 12,
+      "mean": 0.25,
+      "low": 0.101215325276344,
+      "high": 0.398784674723656,
+      "kills": 12,
+      "deaths": 48,
+      "kd": 0.25,
+      "survivals": 0,
+      "survRate": 0,
+      "requests": 27463,
+      "misses": 7,
+      "rating": 13.793103448275861
+    }
+  ]
+}
