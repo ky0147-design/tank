@@ -1,0 +1,70 @@
+starC@ROYAL:6-contestant          normal  4.39  4   ok     ok     ok  
+starC@ROYAL:10-contestant         normal  1.43  2   ok     -8 ~   ok  
+starC@ROYAL:13-contestant         normal  7.69  9   -6 ~   -5 ~   -5 ~
+starC@ROYAL:14-contestant         normal  5.60  8   -1 D   ok     ok* 
+starC@ROYAL:15-contestant         normal  6.47  9  -24 D  -26 D   ok R
+starE@ROYAL:8-contestant          normal  1.90  1   ok     ok     ok  
+starE@ROYAL:9-contestant          normal  2.20  0   -6 ~   ok     ok  
+starE@ROYAL:15-contestant         normal  1.88  3    1 D   -1 !   ok  
+pairedE@PAIRED:4-contestant       normal  3.37  2   ok     ok R   ok  
+pairedE@PAIRED:5-contestant       normal  2.03  0    2 ~    3 !   -1 !
+pairedE@PAIRED:7-contestant       normal  1.49  2   ok     ok R   ok  
+vs2P@PRESSURE:7-contestant        normal  3.49  7    2 D    1 D    0 D
+vs2P@PRESSURE:13-contestant       normal  4.07  7   -2 D   ok R   ok R
+duelY@CLOSE:10-contestant         normal  4.67  5   ok     ok     ok  
+duelY@CLOSE:14-contestant         normal  1.27  1    0 D   ok     ok  
+duelY@CLOSE:17-contestant         normal  1.49  2   ok     ok     ok  
+duelT@CLOSE:17-contestant         normal  6.10  8    0 D    0 D   ok  
+duelT@CLOSE:23-contestant         normal  1.07  1   ok     ok     ok  
+teamW@PAIRS:11-contestant         normal  5.96  4   ok     ok     ok  
+teamW@PAIRS:18-contestant         normal  5.74  7   -1 D   -1 D   -1 D
+teamW@PAIRS:19-contestant         normal  3.36  2   25 D   19 D   ok R
+eliteD@ELITE:0-contestant         normal  4.58  4   ok     ok     ok  
+eliteD@ELITE:1-contestant         normal  4.75  6   ok*    ok     ok  
+eliteD@ELITE:6-contestant         normal  1.42  2    8 D   ok*R   ok  
+eliteD@ELITE:8-contestant         normal  2.61  3   ok     ok     ok  
+eliteD@ELITE:10-contestant        normal  7.47  8   ok     ok     ok  
+eliteD@ELITE:11-contestant        normal  1.91  1   ok     ok     ok  
+eliteD@ELITE:12-contestant        normal  3.90  2    1 D    5 D    6 ~
+eliteD@ELITE:13-contestant        normal  7.22 12    2 D   ok     ok  
+eliteP@ELITE:0-contestant         normal  1.67  2   28 D   ok R   ok R
+eliteP@ELITE:3-contestant         normal  7.06  7   ok     ok     ok  
+eliteP@ELITE:4-contestant         normal  1.59  0   ok R   ok R   ok R
+eliteP@ELITE:9-contestant         normal  1.18  1   ok     ok     ok  
+eliteP@ELITE:13-contestant        normal  2.93  4   ok     ok     ok  
+eliteP@ELITE:14-contestant        normal  7.13 10   ok     ok     ok  
+eliteP@ELITE:15-contestant        normal  1.80  1   -7 D   -3 D   ok R
+crossQ@GRIND:2-contestant         normal  4.93  9    2 D    3 D   ok  
+crossQ@GRIND:4-contestant         normal  1.09  0   30*D   ok*R   ok*R
+crossQ@GRIND:8-contestant         normal  2.10  2    1 D   ok R   ok R
+duelG@CLOSE:0-contestant          normal  1.55  0   ok     ok     ok  
+duelG@CLOSE:8-contestant          normal  2.53  2    2 D   ok     ok  
+duelG@CLOSE:20-contestant         normal  3.57  5   ok*    ok*    ok* 
+duelG@CLOSE:22-contestant         normal  4.41  8   ok     ok     ok  
+eliteFreshH@ELITE:17-contestant   normal  1.48  2    2 D    4 D   ok  
+eliteFreshH@ELITE:18-contestant   normal  3.27  7    0 D   ok     ok  
+eliteFreshH@ELITE:24-contestant   normal  2.21  1   ok     ok     ok  
+eliteFreshH@ELITE:25-contestant   normal  1.68  3   ok     ok     ok  
+eliteFreshH@ELITE:27-contestant   normal  3.22  2  -61 D  -34 D  -30 D
+eliteFreshH@ELITE:28-contestant   normal  2.67  3   ok     ok     ok  
+eliteFreshH@ELITE:34-contestant   normal  2.16  3   ok     ok     ok  
+eliteFreshH@ELITE:36-contestant   normal  1.36  2   ok     ok     ok  
+eliteFreshR@ELITE:16-contestant   normal  1.65  3   ok     ok     ok  
+eliteFreshR@ELITE:22-contestant   normal  1.06  1   ok     ok     ok  
+eliteFreshR@ELITE:28-contestant   normal  5.33 12   -1 D   -1 D   ok  
+eliteFreshR@ELITE:33-contestant   normal  5.39  3   ok*    ok*    ok* 
+eliteFreshR@ELITE:35-contestant   normal  1.71  2   ok*    ok*    ok* 
+eliteFreshG@ELITE:21-contestant   normal  4.87 10   -1 D    1 D   -1 D
+eliteFreshG@ELITE:23-contestant   normal  1.41  2   ok     ok     ok  
+eliteFreshG@ELITE:24-contestant   normal  2.89  3   ok     ok     ok  
+eliteFreshG@ELITE:31-contestant   normal  2.02  4   ok     ok     ok R
+eliteFreshG@ELITE:38-contestant   normal  2.79  0    6 D    6 D    6 D
+teamR@PAIRS:4-contestant          normal  1.77  1    1 D    1 D   -1 D
+teamR@PAIRS:18-contestant         normal  2.88  6    0 D   ok     ok  
+teamR@PAIRS:21-contestant         normal  1.52  1   ok     ok     ok  
+teamG@PAIRS:11-contestant         normal  4.48  2    1 D   -2 D   ok R
+teamG@PAIRS:19-contestant         normal  1.70  2   ok*    ok*    ok* 
+teamG@PAIRS:23-contestant         normal  1.04  1    1 D   ok     ok  
+strongR@FINALPACK:3-contestant    normal  2.85  2   ok     ok     ok  
+strongR@FINALPACK:5-contestant    normal  5.57  7   ok     ok     ok  
+survive 148 / 207 kills 18 avg 1.94 slowest 7.428 over7 1 windows [ 0.68, 1.12, 1.52 ] by time [{"count":69,"ok":38,"kills":6,"wasSafe":3},{"count":69,"ok":50,"kills":6,"wasSafe":4},{"count":69,"ok":60,"kills":6,"wasSafe":3}]

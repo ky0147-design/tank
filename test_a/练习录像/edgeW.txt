@@ -1,0 +1,50 @@
+duelG@CLOSE:0-contestant          normal  1.55  0    1 !    1 !   ok*    ok  
+duelG@CLOSE:8-contestant          normal  2.53  2    0 D    0 D   -1 D   ok* 
+duelG@CLOSE:20-contestant         normal  3.57  5    0*D  -14*D  -20 D   ok* 
+duelG@CLOSE:22-contestant         normal  4.41  8    0 D   ok     ok     ok  
+duelG@CLOSE:23-contestant         normal  0.70  1    0 D   ok     ok     ok  
+eliteFreshH@ELITE:17-contestant   normal  1.48  2    1 D    1 D    1 D    1 D
+eliteFreshH@ELITE:18-contestant   normal  3.27  7    0 D  -19 D  -19 D  -49 D
+eliteFreshH@ELITE:24-contestant   normal  2.21  1    1 ~   ok     ok     ok  
+eliteFreshH@ELITE:25-contestant   normal  1.68  3   ok     -2 !   ok     ok  
+eliteFreshH@ELITE:26-contestant   homing  3.40  1    0 D    1 D    4 D  -49 D
+eliteFreshH@ELITE:27-contestant   normal  3.22  2   -1 D    2 D  -40 D  -75 D
+eliteFreshH@ELITE:28-contestant   normal  2.67  3   ok     ok     ok     ok  
+eliteFreshH@ELITE:34-contestant   normal  2.16  3   ok      7 !   ok     -6 !
+eliteFreshH@ELITE:36-contestant   normal  1.36  2    1 D   -3 D   ok     ok  
+eliteFreshR@ELITE:16-contestant   normal  1.65  3    0 !   ok     ok     ok  
+eliteFreshR@ELITE:22-contestant   normal  1.06  1   ok*    ok*    ok      0 !
+eliteFreshR@ELITE:24-contestant   homing  2.99  2    4 D    4 D   ok R   ok ?
+eliteFreshR@ELITE:26-contestant   homing  2.98  1    0 D    1 D    1 D    0 D
+eliteFreshR@ELITE:27-contestant   normal  0.74  1   ok     ok     ok     ok  
+eliteFreshR@ELITE:28-contestant   normal  5.33 12    0 D    0 D    1 D    1 D
+eliteFreshR@ELITE:32-contestant   homing  2.67  1    6 D   ok     ok R   ok  
+eliteFreshR@ELITE:33-contestant   normal  5.39  3    3 !    0 !   ok*    ok* 
+eliteFreshR@ELITE:34-contestant   homing  5.35  2    2 D    2 D    2 D    2 D
+eliteFreshR@ELITE:35-contestant   normal  1.71  2    9*!    8 !   ok*    ok* 
+eliteFreshR@ELITE:36-contestant   shard   0.88  3    2 D    1 D  -59 D   -2 !
+eliteFreshR@ELITE:37-contestant   homing  1.43  0    0 D   ok     ok     ok  
+eliteFreshG@ELITE:16-contestant   normal  0.77  2    0 D    0 D   ok     ok  
+eliteFreshG@ELITE:21-contestant   normal  4.87 10    0 D    0 D    0 D    0 D
+eliteFreshG@ELITE:23-contestant   normal  1.41  2    3 !    0 !   -2 !    5 !
+eliteFreshG@ELITE:24-contestant   normal  2.89  3    0 D    0 D   -2 D   ok  
+eliteFreshG@ELITE:31-contestant   normal  2.02  4    0 D    1 D   -5 D   ok  
+eliteFreshG@ELITE:38-contestant   normal  2.79  0    0 D    6 D    6 D    2 D
+eliteFreshG@ELITE:39-contestant   normal  0.78  1   ok*     0 !   ok*    ok  
+teamR@PAIRS:0-contestant          homing  2.17  1    2 D    2 D    1 D    4 D
+teamR@PAIRS:2-contestant          homing  3.26  5    9 D    9 D    9 D    5 D
+teamR@PAIRS:4-contestant          normal  1.77  1    0 D    0 D    0 D    0 D
+teamR@PAIRS:14-contestant         normal  0.78  1   ok     ok     ok     ok  
+teamR@PAIRS:16-contestant         homing  3.20  1    1 D    0 D    1 D   ok  
+teamR@PAIRS:18-contestant         normal  2.88  6    1 D   -1 D    1 D    1 D
+teamR@PAIRS:21-contestant         normal  1.52  1    1 D   ok     ok     ok  
+teamR@PAIRS:22-contestant         normal  0.85  1   -3 D    0 D   -3 D   ok  
+teamG@PAIRS:11-contestant         normal  4.48  2    0 D    0 D    0 D   -1 D
+teamG@PAIRS:19-contestant         normal  1.70  2    0 ~   -1 ~   ok*    ok* 
+teamG@PAIRS:23-contestant         normal  1.04  1    0 D   -1 D    0 D    0 D
+strongR@FINALPACK:3-contestant    normal  2.85  2   22 D   22 D   ok     ok  
+strongR@FINALPACK:4-contestant    normal  0.85  0   -1 D   ok     ok     ok  
+strongR@FINALPACK:5-contestant    normal  5.57  7   -1 !   ok     ok     ok  
+strongR@FINALPACK:8-contestant    homing  6.80  4    0 D    1 D    1 D  -28 D
+strongR@FINALPACK:10-contestant   normal  0.72  0   ok*     2 !   ok*R   ok* 
+survive 75 / 196 kills 19 avg 1.792 slowest 6.201 over7 0 windows [ 0.12, 0.29, 0.52, 0.86 ] by time [{"count":49,"ok":8,"kills":5,"wasSafe":8},{"count":49,"ok":13,"kills":2,"wasSafe":9},{"count":49,"ok":25,"kills":6,"wasSafe":1},{"count":49,"ok":29,"kills":6,"wasSafe":4}]

@@ -1,0 +1,23 @@
+guided@eliteFreshR@ELITE:18-carbon homing  4.45  4   13 ~   19 ~   13 ~   22 ~   ok R   ok  
+guided@eliteFreshR@ELITE:21-opus  homing  4.56  4   ok ?   ok     28 ~   ok    -72 ~   ok R
+guided@eliteFreshR@ELITE:24-contestant homing  2.99  2    0 ~   -1 ~   -1 ~   -7 ~   -7 ~  -31 ~
+guided@eliteFreshR@ELITE:26-contestant homing  2.98  1    0 D    0 D    0 D   ok R   ok ?   ok R
+guided@eliteFreshR@ELITE:27-argon homing  2.18  2    2 D    2 ~   ok     ok     ok     ok  
+guided@eliteFreshR@ELITE:32-contestant homing  2.67  1    1 ~   -7 ~   -3 ~   ok      0 ~   ok  
+guided@eliteFreshR@ELITE:34-contestant homing  5.35  2   -3 D    0 ~    0 ~    0 ~    0 ~   -4 ~
+guided@strongR@FINALPACK:8-contestant homing  6.80  4   -1 D    0 ~   -3 D   -1 ~  -16 D   ok  
+guided@eliteR@ELITE:2-contestant  homing  1.91  1    0 D   ok R   ok R   ok R    1 ~  -26 ~
+guided@eliteR@ELITE:5-opus56      homing  6.92  4   ok R   ok ?  -16 ~  -12 ~   ok R   ok R
+guided@eliteA@ELITE:9-contestant  homing  5.41  2   -3 ~   12 ~   -2 ~    6 ~    0 ~    2 ~
+guided@eliteA@ELITE:14-astra63    homing  4.11  3    1 D    1 D    1 ~  -47 ~  -76 ~ -103 ~
+guided@eliteT@ELITE:3-contestant  homing  2.63  1   ok ?   29 ~    8 ~   24 ~   23 ~   19 ~
+guided@eliteT@ELITE:10-carbon     homing  3.25  2    7 ~   12 ~    2 ~  -11 ~   16 ~    7 ~
+guided@strongD@FINALPACK:6-opus56 homing  3.59  2   27 ~   26*~   26*~   27*~   ok     15 ~
+guided@strongD@FINALPACK:12-contestant homing  1.90  1    3 ~   -5 ~    2 ~   11 ~  -16 ~    4 ~
+guided@strongB@FINALPACK:1-contestant homing  0.87  1   ok     ok     ok     ok     ok     ok  
+guided@strongB@FINALPACK:4-astra63 homing  4.51  2   -7 D    7 ~   ok R   ok R   ok     ok  
+guided@strongB@FINALPACK:6-opus56 homing  6.99  5   ok R   ok ?   ok ?   ok ?   ok ?   ok R
+guided@strongB@FINALPACK:7-contestant homing  5.33  2    1 ~    1 ~   -6 ~    5 ~    4 ~    2 ~
+guided@ammo13@BENCH1:10-contestant homing  5.25  1    1 ~   ok     ok     11 ~    9 ~   ok  
+guided@ammo@CLOSE:4-contestant    homing  6.49  5    0 D  -31 ~  -19 ~  -16 ~   -8 ~  -38 ~
+survive 44 / 132 kills 3 avg 1.517 slowest 5.497 over7 0 windows [ 0.35, 0.55, 0.75, 1, 1.25, 1.55 ] by time [{"count":22,"ok":5,"kills":0,"wasSafe":9},{"count":22,"ok":6,"kills":1,"wasSafe":14},{"count":22,"ok":6,"kills":1,"wasSafe":14},{"count":22,"ok":8,"kills":1,"wasSafe":14},{"count":22,"ok":8,"kills":0,"wasSafe":13},{"count":22,"ok":11,"kills":0,"wasSafe":11}]

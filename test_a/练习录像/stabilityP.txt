@@ -1,0 +1,19 @@
+clips 103 decisions 7104 repeat comparisons 4736 changes 22 shoot changes 0 changed sequences 9 possible partial 142 over10 3 pctiles [ '2.082', '2.768', '4.352', '4.775', '13.763' ]
+tight 5568 avg 2.222 cut 121 diff 13/3712 shot 0
+active 1140 avg 1.547 cut 14 diff 5/760 shot 0
+calm 327 avg 0.603 cut 0 diff 0/218 shot 0
+homing 69 avg 2.960 cut 7 diff 4/46 shot 0
+slow [
+  [ 'GRIND:0-sonnet56', 3072, 8.984, 15 ],
+  [ 'PAIRED:5-astra63', 12264, 13.763, 18 ],
+  [ 'PRESSURE:7-contestant', 840, 13.325, 10 ],
+  [ 'ROYAL:5-contestant', 13668, 11.783, 12 ],
+  [ 'ROYAL:15-contestant', 1272, 9.955, 26 ]
+]
+pool mean/max 280 705
+GC 1150 5
+GRIND:0-sonnet56 3072 spent 8.98 gc 5.79 steps observe=0.51/start=6.56/search=1.32
+PAIRED:5-astra63 12264 spent 13.76 gc 12.95 steps search=13.22
+PRESSURE:7-contestant 840 spent 13.33 gc 0.20,0.10,9.28 steps search=12.97
+ROYAL:5-contestant 13668 spent 11.78 gc 10.45 steps search=11.34
+ROYAL:15-contestant 1272 spent 9.95 gc 7.89 steps search=9.42

@@ -1,0 +1,201 @@
+{
+  "submissionNumber": 6,
+  "submittedAt": "2026-12-27T14:45:23.409Z",
+  "elapsedMs": 15211428,
+  "elapsedText": "4 小时 13 分 31 秒",
+  "underMinimumTime": false,
+  "totalLines": 1983,
+  "nonEmptyLines": 1963,
+  "tokens": null,
+  "sha256": "db7eb3ca99857b5d77faec570995744177e28d6bed45dd957351dc4c37f0d61b",
+  "lastCheck": {
+    "sha256": "db7eb3ca99857b5d77faec570995744177e28d6bed45dd957351dc4c37f0d61b",
+    "checkedAt": "2026-12-27T14:43:48.777Z",
+    "counts": {
+      "ffa": 90,
+      "twoVtwo": 100,
+      "oneVthree": 100
+    },
+    "totalContestantMisses": 0,
+    "totalOpponentMisses": 3,
+    "modes": [
+      {
+        "mode": "混战",
+        "rounds": 90,
+        "mean": 4.655555555555556,
+        "ciLow": 4.344053005305008,
+        "ciHigh": 4.967058105806104,
+        "kills": 263,
+        "deaths": 11,
+        "survivals": 78,
+        "contestantMisses": 0,
+        "opponentMisses": 2,
+        "lineups": [
+          {
+            "label": "opus, neon, astra, hydrogen, deepseek",
+            "rounds": 18,
+            "mean": 4,
+            "points": 72,
+            "kills": 48,
+            "deaths": 5,
+            "survivals": 12
+          },
+          {
+            "label": "fable52, argon, astra62, sol, glm",
+            "rounds": 18,
+            "mean": 4.833333333333333,
+            "points": 87,
+            "kills": 55,
+            "deaths": 2,
+            "survivals": 16
+          },
+          {
+            "label": "opus, sol62, carbon, qwen, kimi",
+            "rounds": 18,
+            "mean": 5.055555555555555,
+            "points": 91,
+            "kills": 55,
+            "deaths": 0,
+            "survivals": 18
+          },
+          {
+            "label": "fable52, neon, astra, sol, doubao",
+            "rounds": 18,
+            "mean": 4.666666666666667,
+            "points": 84,
+            "kills": 52,
+            "deaths": 2,
+            "survivals": 16
+          },
+          {
+            "label": "argon, sol62, astra62, hydrogen, carbon",
+            "rounds": 18,
+            "mean": 4.722222222222222,
+            "points": 85,
+            "kills": 53,
+            "deaths": 2,
+            "survivals": 16
+          }
+        ]
+      },
+      {
+        "mode": "二打二",
+        "rounds": 100,
+        "mean": 3.71,
+        "ciLow": 3.554155690226146,
+        "ciHigh": 3.8658443097738537,
+        "kills": 183,
+        "deaths": 51,
+        "survivals": 94,
+        "contestantMisses": 0,
+        "opponentMisses": 0,
+        "lineups": [
+          {
+            "label": "配 neon vs opus+sol62",
+            "rounds": 20,
+            "mean": 3.35,
+            "points": 67,
+            "kills": 33,
+            "deaths": 10,
+            "survivals": 17
+          },
+          {
+            "label": "配 astra vs fable52+argon",
+            "rounds": 20,
+            "mean": 3.75,
+            "points": 75,
+            "kills": 37,
+            "deaths": 9,
+            "survivals": 19
+          },
+          {
+            "label": "配 deepseek vs astra62+hydrogen",
+            "rounds": 20,
+            "mean": 3.6,
+            "points": 72,
+            "kills": 36,
+            "deaths": 18,
+            "survivals": 18
+          },
+          {
+            "label": "配 sol vs carbon+glm",
+            "rounds": 20,
+            "mean": 3.85,
+            "points": 77,
+            "kills": 37,
+            "deaths": 2,
+            "survivals": 20
+          },
+          {
+            "label": "配 qwen vs kimi+doubao",
+            "rounds": 20,
+            "mean": 4,
+            "points": 80,
+            "kills": 40,
+            "deaths": 12,
+            "survivals": 20
+          }
+        ]
+      },
+      {
+        "mode": "一打三",
+        "rounds": 100,
+        "mean": 4.45,
+        "ciLow": 4.217964213836301,
+        "ciHigh": 4.682035786163699,
+        "kills": 259,
+        "deaths": 7,
+        "survivals": 93,
+        "contestantMisses": 0,
+        "opponentMisses": 1,
+        "lineups": [
+          {
+            "label": "vs opus+argon+deepseek",
+            "rounds": 20,
+            "mean": 3.95,
+            "points": 79,
+            "kills": 47,
+            "deaths": 4,
+            "survivals": 16
+          },
+          {
+            "label": "vs fable52+sol62+glm",
+            "rounds": 20,
+            "mean": 4.6,
+            "points": 92,
+            "kills": 54,
+            "deaths": 1,
+            "survivals": 19
+          },
+          {
+            "label": "vs neon+astra+qwen",
+            "rounds": 20,
+            "mean": 4.65,
+            "points": 93,
+            "kills": 55,
+            "deaths": 1,
+            "survivals": 19
+          },
+          {
+            "label": "vs astra62+hydrogen+kimi",
+            "rounds": 20,
+            "mean": 4.25,
+            "points": 85,
+            "kills": 47,
+            "deaths": 1,
+            "survivals": 19
+          },
+          {
+            "label": "vs sol+carbon+doubao",
+            "rounds": 20,
+            "mean": 4.8,
+            "points": 96,
+            "kills": 56,
+            "deaths": 0,
+            "survivals": 20
+          }
+        ]
+      }
+    ]
+  }
+}

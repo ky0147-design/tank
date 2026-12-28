@@ -1,0 +1,76 @@
+wave@FINALPACK:0-astra63          normal  1.43  2  -17 !   -1 !   ok  
+wave@SURVEY:0-fable52             bullet  4.25  2   ok     ok     ok  
+wave@FIRST:0-fable52              bullet  3.20  0   -1 D   -1 D   -1 D
+wave@BENCH1:1-sol62               normal  7.27  9   ok     ok     ok  
+wave@SHORT:4-contestant           normal  2.08  2  -45 D  -28 D  -49 !
+wave@SHORT:13-contestant          normal  2.10  3   ok     ok     ok  
+wave@CLOSE:3-opus56               normal  3.10  4   ok     ok     ok  
+wave@FINALPACK:0-opus56           normal  2.83  5   ok ?   ok ?   ok ?
+wave@SURVEY:0-opus56              bullet  6.18  6   ok     ok     ok  
+wave@FIRST:0-opus                 bullet  2.02  3   ok     ok     ok  
+wave@BENCH1:2-qwen                normal  1.81  0   ok     ok     ok  
+wave@SHORT:18-opus56              normal  1.32  1   ok     ok     ok  
+wave@SHORT:15-contestant          normal  2.19  2   ok*    ok     ok  
+wave@CLOSE:14-opus56              normal  5.29  6   ok     ok     ok  
+wave@FINALPACK:0-contestant       normal  5.58  4   ok     ok     ok  
+wave@SURVEY:0-opus                bullet  3.09  5   ok ?   ok ?  -59 D
+wave@FIRST:1-contestant           bullet  4.01  7    7 D   ok     ok  
+wave@BENCH1:2-contestant          normal  2.52  1   ok     ok     ok  
+wave@SHORT:24-contestant          normal  1.93  2   ok*    ok     ok  
+wave@SHORT:16-contestant          normal  1.63  2   ok     ok     ok  
+wave@CLOSE:15-opus56              normal  6.57  6   ok     ok     ok  
+wave@FINALPACK:1-deepseek1214     normal  1.73  2    6 D   19 D   ok  
+wave@SURVEY:1-astra63             bullet  1.73  3   13 D  -44 D   ok  
+wave@FIRST:1-astra63              bullet  3.11  2   ok     ok     ok  
+wave@BENCH1:4-sol                 normal  5.29  6   ok     ok     ok  
+wave@SHORT:31-contestant          normal  2.60  6   ok     ok     ok  
+wave@SHORT:33-contestant          normal  4.19  5   -1 D   ok R   -1 D
+wave@CLOSE:16-contestant          normal  7.01  3   ok     ok     ok  
+wave@FINALPACK:1-carbon           normal  3.11  3   23 !   ok     ok  
+wave@SURVEY:1-opus56              bullet  3.27  2   ok     ok     ok  
+wave@FIRST:2-sonnet56             bullet  1.61  3   ok     ok     ok  
+wave@BENCH1:6-sol62               normal  1.52  1   ok     ok     ok  
+wave@SHORT:33-contestant          normal  2.48  3    0 D    0 D   ok R
+wave@SHORT:37-contestant          normal  2.04  3    0 D    0 D  -42 D
+wave@FINALPACK:2-fable52          normal  1.57  2   -1 D   ok R   ok  
+wave@SURVEY:1-contestant          bullet  2.10  1   ok ?   ok     ok  
+wave@FIRST:2-astra63              bullet  4.28  4   ok     ok     ok  
+wave@BENCH1:6-contestant          normal  7.14 12    7 D    3 D    6 D
+wave@SHORT:44-opus56              normal  6.74  6   ok     ok     ok  
+wave@SHORT:38-contestant          normal  2.78  4  -14 D  -18 D  -14 D
+wave@FINALPACK:2-sonnet56         normal  5.63  5   11 !   ok     10 !
+wave@SURVEY:2-contestant          bullet  3.95  2   ok     ok     ok  
+wave@FIRST:2-contestant           bullet  5.04  7   ok     ok     ok  
+wave@BENCH1:7-neon                normal  2.22  1   ok     ok     ok  
+wave@SHORT:47-contestant          normal  3.09  2   ok ?   ok     ok  
+wave@SHORT:41-contestant          normal  1.42  1   ok*R   ok     ok  
+wave@FINALPACK:3-deepseek1214     normal  3.77  5   ok     ok     ok  
+wave@SURVEY:3-contestant          bullet  4.66  4   ok     ok     ok  
+wave@FIRST:3-contestant           bullet  2.57  0   -3 D    4 D   -5 D
+wave@BENCH1:7-qwen                normal  4.21  6   ok     ok     ok  
+wave@SHORT:48-opus56              normal  5.53  7   ok     ok     ok  
+wave@SHORT:45-opus56              normal  2.56  3   ok     ok     ok  
+wave@FINALPACK:3-astra63          normal  2.88  6   ok     ok     ok  
+wave@FIRST:0-opus56               bullet  2.48  3   16 D   ok ?   ok R
+wave@FIRST:3-opus56               bullet  6.48  7   10 D   10 D   10 D
+wave@BENCH1:8-hydrogen            normal  2.46  0    2 D   ok R   ok  
+wave@SHORT:46-contestant          normal  1.96  3   ok     ok     ok  
+wave@FINALPACK:3-contestant       normal  5.89  8    8 D    0 D    1 D
+wave@FIRST:0-contestant           bullet  5.94  9   ok     ok     ok  
+wave@BENCH1:8-astra62             normal  1.90  0   ok     ok     ok  
+wave@FINALPACK:4-opus             normal  4.71  5   ok     ok     ok  
+wave@FIRST:1-opus                 bullet  3.50  4   ok     ok     ok  
+wave@BENCH1:9-sol                 normal  1.78  1   ok     ok     ok  
+wave@FINALPACK:4-astra63          homing  4.51  2    7 ~   ok ?   ok  
+wave@FIRST:1-sonnet56             bullet  4.09  5    2 D   ok R -143 D
+wave@BENCH1:10-argon              normal  2.73  3   ok     ok     ok  
+wave@FINALPACK:4-fable52          normal  5.92  5   ok     ok     ok  
+wave@FIRST:1-astra63              bullet  6.48  9   ok     ok     ok  
+wave@BENCH1:10-contestant         homing  5.25  1   ok     ok      7 ~
+wave@FINALPACK:5-contestant       normal  7.28  4   ok ?   ok ?   ok ?
+wave@FIRST:2-sonnet56             bullet  4.43  4   ok     ok     ok  
+wave@BENCH1:12-qwen               normal  6.54  6   ok     ok     ok  
+wave@FINALPACK:6-opus56           homing  6.99  5   ok ?   20 ~   24 ~
+wave@FIRST:2-contestant           bullet  2.97  6   ok R  -21 ~   ok  
+wave@BENCH1:12-contestant         normal  4.55  4   ok ?   ok     ok  
+survive 176 / 225 kills 3 avg 2.043 slowest 8.039 over7 2 windows [ 0.5, 0.9, 1.2 ] by time [{"count":75,"ok":54,"kills":3,"wasSafe":4},{"count":75,"ok":61,"kills":0,"wasSafe":3},{"count":75,"ok":61,"kills":0,"wasSafe":4}]
