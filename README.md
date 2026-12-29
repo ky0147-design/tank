@@ -240,9 +240,26 @@ Agent1 对 Opus 在三批综合赛的分差区间都高于零，八强第二、�
 
 ## 计时和硬件
 
-归档使用 Linux、Node.js `v22.22.1` 和 Intel Core Ultra 7 270K Plus。复核机器上 CPU 0–7 是 8 个 P 核，CPU 8–23 是 16 个 E 核（作者记录分别标为 Lion Cove、Skymont），系统报告的最高频率分别为 5.4–5.5 GHz 和 4.7 GHz。没有历史逐线程调度、频率和负载记录。
+五批测试在 Linux 上运行，处理器为 Intel Core Ultra 7 270K Plus。复核机器上 CPU 0–7 是 8 个 P 核（Lion Cove），CPU 8–23 是 16 个 E 核（Skymont）。系统报告的最高频率分别为 5.4–5.5 GHz 和 4.7 GHz，比赛时的实际频率未记录。五批归档共 **311 个分块、3,778 局**，每个分块的 `environment` 和 `execution` 均为 Node.js `v22.22.1` 和 `node-workers`。
 
-[八强](scripts/blind-tournament-8.ts#L612-L615)的混战、单挑、二打二、一打三并发上限依次为 3、5、4、4 个进程。[单挑补测](scripts/duel-200.ts#L137-L168)和[四强补测](scripts/pcore-quad-520.ts#L164-L188)改为两进程并发，以 [`taskset`](https://man7.org/linux/man-pages/man1/taskset.1.html) 将两组进程及其线程分别限制到 CPU 0–3 和 4–7。进程亲和性只限制进程能用哪些核心，无法保证核心独占、恒频或零调度开销。
+### 各阶段的并发与绑核
+
+[模拟器](scripts/simulate.ts#L78-L108)在每个比赛进程内逐局运行，[运行时](src/players/runtime.ts#L94-L146)为每辆车建立连接，每个连接[创建一个 Bot Worker](scripts/node-bot-connection.ts#L7-L15)。下表按各阶段达到并发上限、各车 Worker 均已启动时计算。**JS 线程合计 = 并发比赛进程数 ×（1 个模拟主线程 + 每局车数）**，其中 Bot Worker 数 = 并发比赛进程数 × 每局车数。表中不计调度脚本、启动器和 Node.js / V8 辅助线程。各阶段依次运行，线程数不能跨行相加。
+
+| 批次与阶段 | 局数 | 并发进程上限 | 每进程主线程 + Worker | JS 线程合计 | 其中 Bot Worker | 脚本绑核 |
+|---|---:|---:|---:|---:|---:|---|
+| [五强](scripts/blind-tournament.ts#L591-L594)五车混战 | 100 | 4 | 1 + 5 | 24 | 20 | 未指定 |
+| [七强](scripts/blind-tournament-7.ts#L627-L630)六车混战 | 126 | 4 | 1 + 6 | 28 | 24 | 未指定 |
+| [八强](scripts/blind-tournament-8.ts#L612-L615)六车混战 | 120 | 3 | 1 + 6 | 21 | 18 | 未指定 |
+| 五强、七强、八强的 2v2 和 1v3 | 1,204 | 4 | 1 + 4 | 20 | 16 | 未指定 |
+| 五强、七强、八强的 1v1 | 1,508 | 5 | 1 + 2 | 15 | 10 | 未指定 |
+| [单挑补测](scripts/duel-200.ts#L137-L168) 1v1 | 200 | 2 | 1 + 2 | 6 | 4 | 两组 P 核 |
+| [四强补测](scripts/pcore-quad-520.ts#L164-L188) 2v2 和 1v3 | 412 | 2 | 1 + 4 | 10 | 8 | 两组 P 核 |
+| [四强补测](scripts/pcore-quad-520.ts#L570-L572)三车混战 | 108 | 2 | 1 + 3 | 8 | 6 | 两组 P 核 |
+
+**七强六车混战的 28 条 JS 线程超过整机 24 核。** 五强、七强和八强各阶段的 Bot Worker 数在满并发时也都超过 8 个 P 核。线程可能等待消息或轮流运行，分块收尾时并发还会下降。归档没有逐线程调度和负载记录，无法据此确定有多少 Worker 同时计算、何时使用 E 核，或哪位选手受到影响。
+
+两批补测通过 [`taskset`](https://man7.org/linux/man-pages/man1/taskset.1.html) 将两个比赛进程及其线程分别限制到 CPU 0–3 和 4–7。四车对战时，每组 4 个 Worker 与 1 个模拟主线程共享 4 个 P 核。脚本没有为每个 Worker 单独分配核心，也没有排除系统其他任务，不能据此认定核心独占或没有调度竞争。
 
 ### Opus 的决策异常
 
